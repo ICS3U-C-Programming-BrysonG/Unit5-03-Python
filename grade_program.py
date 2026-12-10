@@ -52,11 +52,9 @@ def main():
         or level == "1-"
     ):
         mark = calc_mark(level)
+        print("Your mark for your level grade {} is {}%".format(level, mark))
     else:
         print("Please enter a valid level grade")
-
-    print("Your mark for your level grade {} is {}%".format(level, mark))
-
 
 if __name__ == "__main__":
     main()
